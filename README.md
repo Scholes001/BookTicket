@@ -1,17 +1,51 @@
-# ticket_booking_app
+Ticket Booking Application
 
-A new Flutter project.
+About the Project
 
-## Getting Started
+The Ticket Booking Application is a mobile application developed using Flutter to provide users with a convenient platform for exploring events and booking tickets. It features a user-friendly interface, smooth navigation, and Firebase integration for backend services and user authentication.
 
-This project is a starting point for a Flutter application.
+Features
 
-A few resources to get you started if this is your first Flutter project:
+User onboarding screens.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+User registration and login with Firebase Authentication.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Home screen for exploring available events.
+
+Event details and ticket information.
+
+Ticket selection and booking interface.
+
+Booking summary interface.
+
+Responsive and user-friendly mobile interface.
+
+Technologies Used
+
+Flutter
+
+Dart
+
+Firebase Authentication
+
+Cloud Firestore (if used)
+
+Project Type
+
+Mobile Application Development (Frontend and Backend Integration).
+
+Getting Started
+
+Clone this repository.
+
+Navigate to the project directory.
+
+Install dependencies:
+
+flutter pub get
+
+Configure Firebase for your project.
+
+Run the application:
+
+flutter run
